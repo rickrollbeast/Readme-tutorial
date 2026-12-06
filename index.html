@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<!--
+  Home page.
+  Suggested stock photo searches (Unsplash / Pexels / Pixabay):
+  - images/hero-basketball-court.jpg: "basketball on polished hardwood court, dramatic side lighting"
+  - images/basketball-construction.jpg: "close up basketball surface texture, studio light"
+  - images/categories/*.jpg: see the search terms next to each card below
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoopers | Premium Basketballs and Gear</title>
+  <meta name="description" content="Premium basketballs and basketball gear for players of every level.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <script>document.documentElement.classList.add("js-reveal");</script>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Hoopers home">
+        <img src="images/logo.png" width="56" height="56" alt="Hoopers logo">
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Menu</span>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link" href="shop.html">Shop</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button"
+                aria-pressed="false" aria-label="Dark mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+        </button>
+        <button class="icon-btn cart-button" id="cart-button" type="button"
+                aria-label="Shopping cart, 0 items">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/>
+          </svg>
+          <span class="cart-badge" id="cart-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero hero--court" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="images/hero-basketball-court.jpg" width="1920" height="1080"
+             alt="Basketball resting on a polished court under dramatic lighting">
+      </div>
+      <div class="container">
+        <div class="hero__content">
+          <span class="label">New season gear</span>
+          <h1 id="hero-title">Own the Court, Every Bounce</h1>
+          <p class="hero__lead">Premium basketballs and gear for players of every level, from first hoops to the final buzzer.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="shop.html?category=basketballs">Shop Basketballs</a>
+            <a class="btn btn--secondary" href="shop.html">Explore All Gear</a>
+          </div>
+        </div>
+      </div>
+      <span class="hero__ball" aria-hidden="true"></span>
+    </section>
+
+    <!-- Feature highlights -->
+    <section class="section features" aria-label="Store highlights">
+      <div class="container features__grid">
+        <article class="feature reveal">
+          <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="1" y="6" width="15" height="11" rx="1"/><path d="M16 10h4l3 3v4h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></svg>
+          <h3>Free Shipping Over $75</h3>
+          <p>Stock up on balls and gear without paying extra on larger orders.</p>
+        </article>
+        <article class="feature reveal">
+          <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>
+          <h3>Official Size Guarantee</h3>
+          <p>Every ball is sized and weighted to match its official specification.</p>
+        </article>
+        <article class="feature reveal">
+          <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.8 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg>
+          <h3>Premium Materials</h3>
+          <p>Composite leather, moisture-resistant rubber, and channel grooves for real grip.</p>
+        </article>
+        <article class="feature reveal">
+          <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          <h3>Easy Returns</h3>
+          <p>Changed your mind about size? Return unused items within 30 days.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Shop by category -->
+    <section class="section section--alt" aria-labelledby="category-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Browse</span>
+          <h2 id="category-title">Shop by Category</h2>
+        </header>
+
+        <div class="category-grid">
+          <a class="card category-card category-card--navy reveal" href="shop.html?category=basketballs">
+            <div class="card__media"><img src="images/categories/basketballs.jpg" width="800" height="600" alt="Orange basketball on a white background" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Basketballs</h3>
+              <p>Indoor, outdoor, and youth balls for every court.</p>
+            </div>
+          </a>
+          <a class="card category-card category-card--orange reveal" href="shop.html?category=shoes">
+            <div class="card__media"><img src="images/categories/shoes.jpg" width="800" height="600" alt="Navy and orange basketball shoe on a display stand" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Shoes</h3>
+              <p>Grip, support, and cushioning for quick cuts.</p>
+            </div>
+          </a>
+          <a class="card category-card category-card--navy reveal" href="shop.html?category=jerseys">
+            <div class="card__media"><img src="images/categories/jerseys.jpg" width="800" height="600" alt="Navy and white Hoopers reversible jerseys hanging in a locker room" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Jerseys and Apparel</h3>
+              <p>Breathable team jerseys and game-day layers.</p>
+            </div>
+          </a>
+          <a class="card category-card category-card--orange reveal" href="shop.html?category=training">
+            <div class="card__media"><img src="images/categories/training.jpg" width="800" height="600" alt="Hoopers basketball training kit with cones and a ball on a gym floor" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Training Gear</h3>
+              <p>Tools for ball handling, agility, and conditioning.</p>
+            </div>
+          </a>
+          <a class="card category-card category-card--navy reveal" href="shop.html?category=hoop">
+            <div class="card__media"><img src="images/categories/hoop.jpg" width="800" height="600" alt="Orange wall-mounted basketball rim with white net" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Hoop Accessories</h3>
+              <p>Rims, nets, and mounts for home setups.</p>
+            </div>
+          </a>
+          <a class="card category-card category-card--orange reveal" href="shop.html?category=care">
+            <div class="card__media"><img src="images/categories/care.jpg" width="800" height="600" alt="Hoopers ball care kit with pump, needles, cleaner, and cloth" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Ball Care</h3>
+              <p>Pumps, bags, and kits that keep your ball in shape.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by ball size -->
+    <section class="section" aria-labelledby="size-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Find your fit</span>
+          <h2 id="size-title">Shop by Ball Size</h2>
+        </header>
+
+        <div class="size-grid">
+          <a class="size-card reveal" href="shop.html?size=1">
+            <span class="size-card__number">1</span>
+            <h3>Mini</h3>
+            <p>Size 1 for toddlers and first touches.</p>
+          </a>
+          <a class="size-card reveal" href="shop.html?size=5">
+            <span class="size-card__number">5</span>
+            <h3>Youth</h3>
+            <p>Size 5 for ages 8 to 12 and beginners.</p>
+          </a>
+          <a class="size-card reveal" href="shop.html?size=6">
+            <span class="size-card__number">6</span>
+            <h3>Women's</h3>
+            <p>Size 6, the official women's game ball.</p>
+          </a>
+          <a class="size-card reveal" href="shop.html?size=7">
+            <span class="size-card__number">7</span>
+            <h3>Official</h3>
+            <p>Size 7 for men's and most leagues.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured products: rendered from the shared product data in main.js -->
+    <section class="section section--alt" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Top picks</span>
+          <h2 id="featured-title">Featured Products</h2>
+        </header>
+
+        <ul class="product-grid" id="featured-grid" aria-label="Featured products"></ul>
+      </div>
+    </section>
+
+    <!-- Why choose our basketballs -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="container split">
+        <div class="split__text reveal">
+          <span class="section__eyebrow">Built right</span>
+          <h2 id="why-title">Why Choose Our Basketballs</h2>
+          <p>Construction, grip, and materials decide how a ball plays. A good ball feels steady in your hands, bounces the same way every time, and holds up to a season of outdoor use.</p>
+          <ul class="check-list">
+            <li>Composite leather cover for soft touch and steady bounce</li>
+            <li>Deep channel grooves for a secure grip on every dribble</li>
+            <li>Consistent bounce, tested to official rebound standards</li>
+            <li>Moisture-resistant rubber that holds up on wet courts</li>
+          </ul>
+        </div>
+        <figure class="split__media reveal">
+          <img src="images/basketball-construction.jpg" width="800" height="800"
+               alt="Orange basketball on a white background" loading="lazy">
+          <figcaption>Up close: the channel grooves that give you control.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section--alt" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow">Real players</span>
+          <h2 id="testimonials-title">What Our Customers Say</h2>
+        </header>
+
+        <div class="carousel" data-carousel>
+          <div class="carousel__track" data-carousel-track>
+            <figure class="card testimonial">
+              <blockquote>
+                <p>"The Youth Size 5 ball made practice fun for my son. He finally stopped dribbling into his feet."</p>
+              </blockquote>
+              <figcaption><strong>Maria</strong>, parent from Toronto</figcaption>
+            </figure>
+            <figure class="card testimonial">
+              <blockquote>
+                <p>"I order balls for my whole team. They hold their shape and grip even after a season of outdoor games."</p>
+              </blockquote>
+              <figcaption><strong>Coach Daniel</strong>, youth league coach</figcaption>
+            </figure>
+            <figure class="card testimonial">
+              <blockquote>
+                <p>"The indoor composite ball feels just right. Sizing was spot on and the shipping was quick."</p>
+              </blockquote>
+              <figcaption><strong>Jordan</strong>, weekend player from Atlanta</figcaption>
+            </figure>
+          </div>
+
+          <div class="carousel__controls">
+            <button class="icon-btn icon-btn--dark" type="button" data-carousel-prev aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="carousel__dots" data-carousel-dots></div>
+            <button class="icon-btn icon-btn--dark" type="button" data-carousel-next aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sign-up banner -->
+    <section class="section signup-banner" aria-labelledby="signup-title">
+      <div class="container signup-banner__inner reveal">
+        <div>
+          <h2 id="signup-title">Get 10% Off Your First Order</h2>
+          <p>Join the Hoopers list for drops, restocks, and first-order savings.</p>
+        </div>
+        <form class="signup-banner__form" action="#" method="post" novalidate>
+          <label class="visually-hidden" for="signup-email">Email address</label>
+          <input id="signup-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">Claim 10% Off</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <img src="images/logo.png" width="72" height="72" alt="Hoopers logo" loading="lazy">
+          <p>Premium basketballs and gear for players of every level. Built to bounce, made to last.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/hoopers_sample" target="_blank" rel="noopener" aria-label="Hoopers on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+            </a>
+            <a href="https://www.facebook.com/hoopers.sample" target="_blank" rel="noopener" aria-label="Hoopers on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6c0-.8.4-1 1.1-1H17V2h-2.9C11.5 2 11 3.7 11 5.6V8H8v3h3v11h3V11h2.6l.4-3z"/></svg>
+            </a>
+            <a href="https://x.com/hoopers_sample" target="_blank" rel="noopener" aria-label="Hoopers on X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9L1 2h7l4.8 6.4L18.2 2zm-1.2 18h1.9L7.1 3.9H5.1L17 20z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Shop</h4>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <ul class="site-footer__links">
+            <li>418 Hardwood Avenue, Suite 100</li>
+            <li>Riverton, ST 55501</li>
+            <li><a href="tel:+15555550100">(555) 555-0100</a></li>
+            <li><a href="mailto:hello@hoopers-example.com">hello@hoopers-example.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Newsletter</h4>
+          <p>Sign up for news, drops, and first-order savings.</p>
+          <form class="newsletter" action="#" method="post" novalidate>
+            <label class="visually-hidden" for="newsletter-email">Email address</label>
+            <input id="newsletter-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn btn--primary btn--block" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <p class="site-footer__bottom">&copy; <span id="current-year">2026</span> Hoopers. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

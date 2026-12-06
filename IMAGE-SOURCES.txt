@@ -1,0 +1,40 @@
+FREE IMAGE SOURCES FOR THE HOOPERS SITE
+=======================================
+
+Download each photo from the link, save it under the file name shown, and resize
+it to 800 x 600 (or 800 x 800 for square slots). Keep the photographer name for CREDITS.
+
+Slot                                  File to save as                 Candidate (free license)
+------------------------------------  ------------------------------  --------------------------------------------------------------
+Hero (dramatic court lighting)        images/hero-basketball-court.jpg
+                                      https://www.pexels.com/photo/2834913/
+                                      Basketball player dunking at sunset on an outdoor court (Pexels, free to use)
+
+About: founder at the park            images/about-founder-park.jpg
+                                      https://www.pexels.com/photo/6485128/
+                                      Basketball game at sunset (Pexels, free to use)
+                                      Use only if it fits; check the photo before you use it.
+
+Team portraits (3)                    images/team/team-1.jpg, team-2.jpg, team-3.jpg
+                                      Not found yet. Search "portrait basketball coach" on
+                                      https://unsplash.com or https://www.pexels.com and choose
+                                      a photo with a clear, friendly portrait.
+
+Jerseys and apparel                   images/categories/jerseys.jpg and
+                                      images/products/reversible-team-jersey.jpg
+                                      Not found yet. Avoid photos with NBA or team logos
+                                      (for example, Chicago Bulls or Raptors jerseys).
+                                      Search "plain basketball jersey" on Unsplash or Pexels.
+
+Training gear                         images/categories/training.jpg
+                                      Not found yet. Search "basketball training cones"
+                                      on https://www.pexels.com
+
+Other shop products                   images/products/*.jpg
+                                      Search each product's imageSearchTerm (in main.js)
+                                      on Unsplash or Pexels.
+
+Rules
+- Use Unsplash or Pexels only. Their photos are free for commercial use.
+- Do not use photos that show visible brand logos, team names, or NBA marks.
+- Keep the photographer name and link for every photo you use.
